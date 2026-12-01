@@ -63,6 +63,22 @@
         "optimal_score": 106.1,
         "management_gap": 12.0,
         "bench_points": 1.2
+      },
+      "12": {
+        "score": 124.22,
+        "position_aggregates": {
+          "QB": 18.42,
+          "RB": 53.2,
+          "WR": 31.9,
+          "TE": 18.7,
+          "K": 2.0,
+          "DEF": 0.0,
+          "D/ST": 0.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 162.92,
+        "management_gap": 38.7,
+        "bench_points": 90.62
       }
     },
     "Morgan's Team!": {
@@ -113,6 +129,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 134.42,
+        "position_aggregates": {
+          "QB": 13.62,
+          "RB": 39.1,
+          "WR": 26.2,
+          "TE": 13.5,
+          "K": 14.0,
+          "DEF": 28.0,
+          "D/ST": 28.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 146.12,
+        "management_gap": 11.7,
+        "bench_points": 21.5
       }
     },
     "Monster of the Midway": {
@@ -163,6 +195,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 133.54,
+        "position_aggregates": {
+          "QB": 24.54,
+          "RB": 27.9,
+          "WR": 55.0,
+          "TE": 11.1,
+          "K": 10.0,
+          "DEF": 5.0,
+          "D/ST": 5.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 140.7,
+        "management_gap": 7.16,
+        "bench_points": 58.800000000000004
       }
     },
     "Stiff Arm tim": {
@@ -213,6 +261,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 119.56,
+        "position_aggregates": {
+          "QB": 20.16,
+          "RB": 11.9,
+          "WR": 67.5,
+          "TE": 4.0,
+          "K": 10.0,
+          "DEF": 6.0,
+          "D/ST": 6.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 128.76,
+        "management_gap": 9.2,
+        "bench_points": 25.400000000000002
       }
     },
     "Scott\u2019s Tots": {
@@ -263,6 +327,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 155.54,
+        "position_aggregates": {
+          "QB": 19.14,
+          "RB": 81.5,
+          "WR": 22.6,
+          "TE": 12.3,
+          "K": 15.0,
+          "DEF": 5.0,
+          "D/ST": 5.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 159.54,
+        "management_gap": 4.0,
+        "bench_points": 17.0
       }
     },
     "Game of Throws": {
@@ -313,6 +393,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 71.2,
+        "position_aggregates": {
+          "QB": 8.1,
+          "RB": 20.1,
+          "WR": 26.0,
+          "TE": 4.0,
+          "K": 9.0,
+          "DEF": 4.0,
+          "D/ST": 4.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 96.2,
+        "management_gap": 25.0,
+        "bench_points": 34.800000000000004
       }
     },
     "Hut Hut Eich": {
@@ -363,6 +459,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 113.32,
+        "position_aggregates": {
+          "QB": 14.22,
+          "RB": 37.6,
+          "WR": 32.6,
+          "TE": 10.9,
+          "K": 18.0,
+          "DEF": 0.0,
+          "D/ST": 0.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 152.0,
+        "management_gap": 38.68,
+        "bench_points": 75.8
       }
     },
     "Penalty Flag Sachin": {
@@ -413,6 +525,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 139.04,
+        "position_aggregates": {
+          "QB": 5.54,
+          "RB": 50.4,
+          "WR": 60.0,
+          "TE": 2.1,
+          "K": 13.0,
+          "DEF": 8.0,
+          "D/ST": 8.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 174.64,
+        "management_gap": 35.6,
+        "bench_points": 78.4
       }
     },
     "The Blackberries": {
@@ -463,6 +591,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 111.94,
+        "position_aggregates": {
+          "QB": 26.54,
+          "RB": 7.5,
+          "WR": 40.8,
+          "TE": 25.1,
+          "K": 10.0,
+          "DEF": 2.0,
+          "D/ST": 2.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 132.14,
+        "management_gap": 20.2,
+        "bench_points": 39.84
       }
     },
     "High Quality TD Rate": {
@@ -513,6 +657,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 94.46,
+        "position_aggregates": {
+          "QB": 7.16,
+          "RB": 46.2,
+          "WR": 27.8,
+          "TE": 3.3,
+          "K": 8.0,
+          "DEF": 2.0,
+          "D/ST": 2.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 105.26,
+        "management_gap": 10.8,
+        "bench_points": 24.1
       }
     },
     "Blitz Squad Joseph": {
@@ -563,6 +723,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 83.86,
+        "position_aggregates": {
+          "QB": 3.46,
+          "RB": 26.4,
+          "WR": 32.6,
+          "TE": 14.4,
+          "K": 4.0,
+          "DEF": 3.0,
+          "D/ST": 3.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 97.8,
+        "management_gap": 13.94,
+        "bench_points": 34.44
       }
     },
     "Goal Line Stand Jesse": {
@@ -613,6 +789,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 81.72,
+        "position_aggregates": {
+          "QB": 16.42,
+          "RB": 37.2,
+          "WR": 15.2,
+          "TE": 4.9,
+          "K": 4.0,
+          "DEF": 4.0,
+          "D/ST": 4.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 103.02,
+        "management_gap": 21.3,
+        "bench_points": 44.519999999999996
       }
     },
     "big d's fantasy": {
@@ -663,6 +855,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 124.42,
+        "position_aggregates": {
+          "QB": 13.52,
+          "RB": 33.7,
+          "WR": 26.5,
+          "TE": 21.7,
+          "K": 11.0,
+          "DEF": 18.0,
+          "D/ST": 18.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 131.82,
+        "management_gap": 7.4,
+        "bench_points": 33.0
       }
     },
     "Dasher Mafia": {
@@ -713,6 +921,22 @@
         "optimal_score": 0.0,
         "management_gap": 0.0,
         "bench_points": 0.0
+      },
+      "12": {
+        "score": 84.32,
+        "position_aggregates": {
+          "QB": 16.82,
+          "RB": 34.1,
+          "WR": 17.9,
+          "TE": -0.5,
+          "K": 6.0,
+          "DEF": 10.0,
+          "D/ST": 10.0,
+          "FLEX": 0.0
+        },
+        "optimal_score": 107.12,
+        "management_gap": 22.8,
+        "bench_points": 53.3
       }
     }
   },
@@ -754,6 +978,12 @@
         "position": "RB",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 32.9,
+        "projected_points": 7.23,
         "stats": {}
       }
     },
@@ -815,6 +1045,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 19.9,
+        "projected_points": 7.6,
+        "stats": {}
       }
     },
     "Trey McBride": {
@@ -834,6 +1070,12 @@
         "position": "TE",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 18.7,
+        "projected_points": 7.03,
         "stats": {}
       }
     },
@@ -917,6 +1159,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 4.0,
+        "projected_points": 12.93,
+        "stats": {}
       }
     },
     "Rachaad White": {
@@ -977,6 +1225,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 5.8,
+        "projected_points": 0.0,
+        "stats": {}
       }
     },
     "George Kittle": {
@@ -997,6 +1251,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 13.5,
+        "projected_points": 7.73,
+        "stats": {}
       }
     },
     "Jonah Coleman": {
@@ -1010,6 +1270,12 @@
         "position": "RB",
         "actual_points": 18.8,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 15.2,
+        "projected_points": 9.4,
         "stats": {}
       }
     },
@@ -1030,6 +1296,12 @@
         "position": "K",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 14.0,
+        "projected_points": 8.0,
         "stats": {}
       }
     },
@@ -1065,6 +1337,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 24.54,
+        "projected_points": 10.72,
+        "stats": {}
       }
     },
     "Derrick Henry": {
@@ -1084,6 +1362,12 @@
         "position": "RB",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 9.6,
+        "projected_points": 8.19,
         "stats": {}
       }
     },
@@ -1105,6 +1389,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 18.3,
+        "projected_points": 7.63,
+        "stats": {}
       }
     },
     "Garrett Wilson": {
@@ -1124,6 +1414,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 11.4,
+        "projected_points": 5.2,
         "stats": {}
       }
     },
@@ -1145,6 +1441,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 15.4,
+        "projected_points": 8.4,
+        "stats": {}
       }
     },
     "Travis Kelce": {
@@ -1164,6 +1466,12 @@
         "position": "TE",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 11.1,
+        "projected_points": 7.43,
         "stats": {}
       }
     },
@@ -1185,6 +1493,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 28.2,
+        "projected_points": 2.3,
+        "stats": {}
       }
     },
     "Bills": {
@@ -1205,6 +1519,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 5.0,
+        "projected_points": 9.0,
+        "stats": {}
       }
     },
     "Bryce Young": {
@@ -1218,6 +1538,12 @@
         "position": "QB",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 20.16,
+        "projected_points": 4.05,
         "stats": {}
       }
     },
@@ -1247,6 +1573,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 5.6,
+        "projected_points": 4.55,
+        "stats": {}
       }
     },
     "Zay Flowers": {
@@ -1266,6 +1598,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 22.0,
+        "projected_points": 5.57,
         "stats": {}
       }
     },
@@ -1287,6 +1625,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 2.5,
+        "projected_points": 21.87,
+        "stats": {}
       }
     },
     "Mark Andrews": {
@@ -1300,6 +1644,12 @@
         "position": "TE",
         "actual_points": 3.9,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 4.0,
+        "projected_points": 1.95,
         "stats": {}
       }
     },
@@ -1329,6 +1679,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 10.0,
+        "projected_points": 2.5,
+        "stats": {}
       }
     },
     "Broncos": {
@@ -1342,6 +1698,12 @@
         "position": "DEF",
         "actual_points": 7.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 6.0,
+        "projected_points": 3.5,
         "stats": {}
       }
     },
@@ -1363,6 +1725,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 19.14,
+        "projected_points": 20.9,
+        "stats": {}
       }
     },
     "Javonte Williams": {
@@ -1382,6 +1750,12 @@
         "position": "RB",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 33.3,
+        "projected_points": 10.03,
         "stats": {}
       }
     },
@@ -1403,6 +1777,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 48.2,
+        "projected_points": 19.2,
+        "stats": {}
       }
     },
     "KC Concepcion Jr.": {
@@ -1423,6 +1803,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 11.3,
+        "projected_points": 10.17,
+        "stats": {}
       }
     },
     "Quentin Johnston": {
@@ -1436,6 +1822,12 @@
         "position": "WR",
         "actual_points": 13.3,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 3.2,
+        "projected_points": 6.65,
         "stats": {}
       }
     },
@@ -1456,6 +1848,12 @@
         "position": "TE",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 12.3,
+        "projected_points": 3.6,
         "stats": {}
       }
     },
@@ -1533,6 +1931,12 @@
         "actual_points": 36.3,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 0.0,
+        "projected_points": 18.15,
+        "stats": {}
       }
     },
     "Alvin Kamara": {
@@ -1561,12 +1965,24 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 3.9,
+        "projected_points": 7.7,
+        "stats": {}
       }
     },
     "Carnell Tate": {
       "10": {
         "position": "WR",
         "actual_points": 0.0,
+        "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 22.1,
         "projected_points": 0.0,
         "stats": {}
       }
@@ -1588,6 +2004,12 @@
         "position": "TE",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 4.0,
+        "projected_points": 14.67,
         "stats": {}
       }
     },
@@ -1629,6 +2051,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 9.0,
+        "projected_points": 7.0,
+        "stats": {}
       }
     },
     "Jaguars": {
@@ -1649,6 +2077,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 4.0,
+        "projected_points": 4.67,
+        "stats": {}
       }
     },
     "Braelon Allen": {
@@ -1668,6 +2102,12 @@
         "position": "RB",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 8.4,
+        "projected_points": 3.67,
         "stats": {}
       }
     },
@@ -1702,6 +2142,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 20.4,
+        "projected_points": 17.9,
         "stats": {}
       }
     },
@@ -1743,6 +2189,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 10.9,
+        "projected_points": 9.43,
+        "stats": {}
       }
     },
     "Khalil Shakir": {
@@ -1756,6 +2208,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 6.3,
+        "projected_points": 3.75,
         "stats": {}
       }
     },
@@ -1776,6 +2234,12 @@
         "position": "K",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 18.0,
+        "projected_points": 8.0,
         "stats": {}
       }
     },
@@ -1817,6 +2281,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 5.54,
+        "projected_points": 12.4,
+        "stats": {}
       }
     },
     "Rhamondre Stevenson": {
@@ -1857,6 +2327,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 44.0,
+        "projected_points": 15.93,
+        "stats": {}
       }
     },
     "Amon-Ra St. Brown": {
@@ -1876,6 +2352,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 21.6,
+        "projected_points": 14.13,
         "stats": {}
       }
     },
@@ -1917,6 +2399,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 2.1,
+        "projected_points": 1.67,
+        "stats": {}
       }
     },
     "Woody Marks": {
@@ -1957,6 +2445,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 13.0,
+        "projected_points": 5.0,
+        "stats": {}
       }
     },
     "Bengals": {
@@ -1976,6 +2470,12 @@
         "position": "DEF",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 8.0,
+        "projected_points": 2.33,
         "stats": {}
       }
     },
@@ -1997,6 +2497,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 26.54,
+        "projected_points": 18.31,
+        "stats": {}
       }
     },
     "Kaelon Black": {
@@ -2017,6 +2523,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 0.6,
+        "projected_points": 7.2,
+        "stats": {}
       }
     },
     "David Montgomery": {
@@ -2029,6 +2541,12 @@
       "11": {
         "position": "RB",
         "actual_points": 0.0,
+        "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 6.9,
         "projected_points": 0.0,
         "stats": {}
       }
@@ -2044,6 +2562,12 @@
         "position": "WR",
         "actual_points": 12.1,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 26.8,
+        "projected_points": 21.6,
         "stats": {}
       }
     },
@@ -2064,6 +2588,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 14.0,
+        "projected_points": 4.67,
         "stats": {}
       }
     },
@@ -2113,6 +2643,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 10.0,
+        "projected_points": 7.33,
+        "stats": {}
       }
     },
     "Texans": {
@@ -2132,6 +2668,12 @@
         "position": "DEF",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 2.0,
+        "projected_points": 6.0,
         "stats": {}
       }
     },
@@ -2153,6 +2695,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 7.16,
+        "projected_points": 17.3,
+        "stats": {}
       }
     },
     "Kyren Williams": {
@@ -2172,6 +2720,12 @@
         "position": "RB",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 16.5,
+        "projected_points": 4.77,
         "stats": {}
       }
     },
@@ -2207,6 +2761,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 16.5,
+        "projected_points": 12.27,
+        "stats": {}
       }
     },
     "Wan'Dale Robinson": {
@@ -2241,6 +2801,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 3.3,
+        "projected_points": 4.53,
+        "stats": {}
       }
     },
     "Tee Higgins": {
@@ -2260,6 +2826,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 0.0,
+        "projected_points": 10.6,
         "stats": {}
       }
     },
@@ -2303,6 +2875,12 @@
         "actual_points": 16.68,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 3.46,
+        "projected_points": 8.34,
+        "stats": {}
       }
     },
     "Christian McCaffrey": {
@@ -2323,6 +2901,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 19.1,
+        "projected_points": 23.0,
+        "stats": {}
       }
     },
     "Cam Skattebo": {
@@ -2336,6 +2920,12 @@
         "position": "RB",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 7.3,
+        "projected_points": 13.6,
         "stats": {}
       }
     },
@@ -2357,6 +2947,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 13.7,
+        "projected_points": 7.37,
+        "stats": {}
       }
     },
     "Drake London": {
@@ -2377,6 +2973,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 16.8,
+        "projected_points": 9.57,
+        "stats": {}
       }
     },
     "Sam LaPorta": {
@@ -2396,6 +2998,12 @@
         "position": "TE",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 14.4,
+        "projected_points": 3.27,
         "stats": {}
       }
     },
@@ -2437,6 +3045,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 4.0,
+        "projected_points": 7.0,
+        "stats": {}
       }
     },
     "Patriots": {
@@ -2477,6 +3091,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 16.42,
+        "projected_points": 13.79,
+        "stats": {}
       }
     },
     "Bijan Robinson": {
@@ -2496,6 +3116,12 @@
         "position": "RB",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 26.3,
+        "projected_points": 14.8,
         "stats": {}
       }
     },
@@ -2517,6 +3143,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 2.3,
+        "projected_points": 8.83,
+        "stats": {}
       }
     },
     "Malik Nabers": {
@@ -2536,6 +3168,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 11.7,
+        "projected_points": 5.57,
         "stats": {}
       }
     },
@@ -2557,6 +3195,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 3.5,
+        "projected_points": 8.67,
+        "stats": {}
       }
     },
     "Kyle Pitts Sr.": {
@@ -2576,6 +3220,12 @@
         "position": "TE",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 4.9,
+        "projected_points": 4.1,
         "stats": {}
       }
     },
@@ -2597,6 +3247,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 8.6,
+        "projected_points": 7.2,
+        "stats": {}
       }
     },
     "Wil Lutz": {
@@ -2617,6 +3273,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 4.0,
+        "projected_points": 3.0,
+        "stats": {}
       }
     },
     "Lions": {
@@ -2636,6 +3298,12 @@
         "position": "DEF",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 4.0,
+        "projected_points": 6.67,
         "stats": {}
       }
     },
@@ -2677,6 +3345,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 19.5,
+        "projected_points": 12.8,
+        "stats": {}
       }
     },
     "Bam Knight": {
@@ -2704,6 +3378,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 16.2,
+        "projected_points": 13.3,
         "stats": {}
       }
     },
@@ -2739,6 +3419,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 18.3,
+        "projected_points": 2.43,
+        "stats": {}
       }
     },
     "Tony Pollard": {
@@ -2752,6 +3438,12 @@
         "position": "RB",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 14.2,
+        "projected_points": 11.95,
         "stats": {}
       }
     },
@@ -2773,6 +3465,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 11.0,
+        "projected_points": 6.67,
+        "stats": {}
       }
     },
     "Vikings": {
@@ -2793,6 +3491,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 18.0,
+        "projected_points": 8.67,
+        "stats": {}
       }
     },
     "Jared Goff": {
@@ -2806,6 +3510,12 @@
         "position": "QB",
         "actual_points": 6.3,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 16.82,
+        "projected_points": 3.15,
         "stats": {}
       }
     },
@@ -2827,6 +3537,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 13.8,
+        "projected_points": 5.8,
+        "stats": {}
       }
     },
     "Jadarian Price": {
@@ -2840,6 +3556,12 @@
         "position": "RB",
         "actual_points": 11.8,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 4.4,
+        "projected_points": 11.6,
         "stats": {}
       }
     },
@@ -2879,6 +3601,12 @@
         "actual_points": 6.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 6.0,
+        "projected_points": 4.5,
+        "stats": {}
       }
     },
     "Chiefs": {
@@ -2899,6 +3627,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 10.0,
+        "projected_points": 7.33,
+        "stats": {}
       }
     },
     "Chase McLaughlin": {
@@ -2907,6 +3641,12 @@
         "actual_points": 10.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 2.0,
+        "projected_points": 10.0,
+        "stats": {}
       }
     },
     "Buccaneers": {
@@ -2914,6 +3654,12 @@
         "position": "DEF",
         "actual_points": 11.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 0.0,
+        "projected_points": 11.0,
         "stats": {}
       }
     },
@@ -2947,6 +3693,12 @@
         "actual_points": 3.1,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 29.2,
+        "projected_points": 3.1,
+        "stats": {}
       }
     },
     "Makai Lemon": {
@@ -2963,6 +3715,12 @@
         "actual_points": 8.2,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 0.7,
+        "projected_points": 8.2,
+        "stats": {}
       }
     },
     "Luther Burden III": {
@@ -2976,6 +3734,12 @@
         "position": "WR",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 7.5,
+        "projected_points": 10.35,
         "stats": {}
       }
     },
@@ -2998,6 +3762,12 @@
         "position": "TE",
         "actual_points": 0.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": -0.5,
+        "projected_points": 4.7,
         "stats": {}
       }
     },
@@ -3027,6 +3797,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 18.3,
+        "projected_points": 2.35,
+        "stats": {}
       }
     },
     "Devin Singletary": {
@@ -3049,6 +3825,12 @@
         "actual_points": 0.0,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 10.3,
+        "projected_points": 1.6,
+        "stats": {}
       }
     },
     "Tucker Kraft": {
@@ -3063,6 +3845,12 @@
         "actual_points": 2.9,
         "projected_points": 1.9,
         "stats": {}
+      },
+      "12": {
+        "position": "TE",
+        "actual_points": 3.4,
+        "projected_points": 2.4,
+        "stats": {}
       }
     },
     "Bucky Irving": {
@@ -3070,6 +3858,12 @@
         "position": "RB",
         "actual_points": 28.5,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 29.7,
+        "projected_points": 28.5,
         "stats": {}
       }
     },
@@ -3086,6 +3880,12 @@
         "position": "DEF",
         "actual_points": 14.0,
         "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 2.0,
+        "projected_points": 14.0,
         "stats": {}
       }
     },
@@ -3139,6 +3939,12 @@
         "actual_points": 10.6,
         "projected_points": 0.0,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 6.3,
+        "projected_points": 10.6,
+        "stats": {}
       }
     },
     "Chris Godwin Jr.": {
@@ -3169,6 +3975,12 @@
         "actual_points": 35.1,
         "projected_points": null,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 19.6,
+        "projected_points": 17.55,
+        "stats": {}
       }
     },
     "Jacoby Brissett": {
@@ -3197,6 +4009,12 @@
         "actual_points": 15.4,
         "projected_points": null,
         "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 12.6,
+        "projected_points": 7.7,
+        "stats": {}
       }
     },
     "Germie Bernard": {
@@ -3210,6 +4028,12 @@
         "position": "WR",
         "actual_points": 1.0,
         "projected_points": null,
+        "stats": {}
+      },
+      "12": {
+        "position": "WR",
+        "actual_points": 6.8,
+        "projected_points": 0.5,
         "stats": {}
       }
     },
@@ -3225,6 +4049,12 @@
         "actual_points": 19.0,
         "projected_points": null,
         "stats": {}
+      },
+      "12": {
+        "position": "K",
+        "actual_points": 15.0,
+        "projected_points": 9.5,
+        "stats": {}
       }
     },
     "Colts": {
@@ -3238,6 +4068,12 @@
         "position": "DEF",
         "actual_points": 12.0,
         "projected_points": null,
+        "stats": {}
+      },
+      "12": {
+        "position": "DEF",
+        "actual_points": 5.0,
+        "projected_points": 6.0,
         "stats": {}
       }
     },
@@ -3281,6 +4117,12 @@
         "actual_points": 17.5,
         "projected_points": null,
         "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 19.9,
+        "projected_points": 8.75,
+        "stats": {}
       }
     },
     "Tyler Shough": {
@@ -3295,12 +4137,24 @@
         "actual_points": 10.98,
         "projected_points": null,
         "stats": {}
+      },
+      "12": {
+        "position": "QB",
+        "actual_points": 14.22,
+        "projected_points": 5.49,
+        "stats": {}
       }
     },
     "Kyle Monangai": {
       "11": {
         "position": "RB",
         "actual_points": 0.0,
+        "projected_points": 0.0,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 15.9,
         "projected_points": 0.0,
         "stats": {}
       }
@@ -3316,6 +4170,12 @@
         "position": "RB",
         "actual_points": 12.5,
         "projected_points": null,
+        "stats": {}
+      },
+      "12": {
+        "position": "RB",
+        "actual_points": 14.0,
+        "projected_points": 6.25,
         "stats": {}
       }
     },
@@ -3534,7 +4394,167 @@
         "projected_points": 5.0,
         "stats": {}
       }
+    },
+    "Anthony Richardson Sr.": {
+      "12": {
+        "position": "QB",
+        "actual_points": 18.42,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Jakobi Meyers": {
+      "12": {
+        "position": "WR",
+        "actual_points": 12.0,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Chig Okonkwo": {
+      "12": {
+        "position": "TE",
+        "actual_points": 6.8,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Dominic Zvada": {
+      "12": {
+        "position": "K",
+        "actual_points": 10.0,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Geno Smith": {
+      "12": {
+        "position": "QB",
+        "actual_points": 13.52,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Rico Dowdle": {
+      "12": {
+        "position": "RB",
+        "actual_points": 6.4,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "George Pickens": {
+      "12": {
+        "position": "WR",
+        "actual_points": 11.7,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Rome Odunze": {
+      "12": {
+        "position": "WR",
+        "actual_points": 26.7,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Mike Evans": {
+      "12": {
+        "position": "WR",
+        "actual_points": 5.9,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Chargers": {
+      "12": {
+        "position": "DEF",
+        "actual_points": 0.0,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "J.J. McCarthy": {
+      "12": {
+        "position": "QB",
+        "actual_points": 13.62,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Emeka Egbuka": {
+      "12": {
+        "position": "WR",
+        "actual_points": 20.4,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Steelers": {
+      "12": {
+        "position": "DEF",
+        "actual_points": 28.0,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Xavier Hutchinson": {
+      "12": {
+        "position": "WR",
+        "actual_points": 2.1,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Cowboys": {
+      "12": {
+        "position": "DEF",
+        "actual_points": 3.0,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Cairo Santos": {
+      "12": {
+        "position": "K",
+        "actual_points": 8.0,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "DeVonta Smith": {
+      "12": {
+        "position": "WR",
+        "actual_points": 43.0,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Jayden Daniels": {
+      "12": {
+        "position": "QB",
+        "actual_points": 8.1,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Dylan Sampson": {
+      "12": {
+        "position": "RB",
+        "actual_points": 6.1,
+        "projected_points": null,
+        "stats": {}
+      }
+    },
+    "Tank Dell": {
+      "12": {
+        "position": "WR",
+        "actual_points": 10.4,
+        "projected_points": null,
+        "stats": {}
+      }
     }
   },
-  "last_updated": "2026-11-17T18:59:41.787002"
+  "last_updated": "2026-12-01T16:05:47.409000"
 }
