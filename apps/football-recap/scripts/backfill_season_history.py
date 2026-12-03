@@ -47,6 +47,11 @@ REAL_RECAP_TEXT = {
     6: open(os.path.join(_APP_ROOT, "scripts", "_backfill_text", "week6.txt")).read(),
     7: open(os.path.join(_APP_ROOT, "scripts", "_backfill_text", "week7.txt")).read(),
     8: open(os.path.join(_APP_ROOT, "scripts", "_backfill_text", "week8.txt")).read(),
+    # Week 11's automation run never completed/pushed (see repo-state.md's
+    # 2026-12-01 entry), even though the real recap was sent to Slack on
+    # 2026-11-24 — scraped via slack_read_channel on 2026-12-03 and backfilled
+    # the same way Weeks 1-8 were on 2026-11-17.
+    11: open(os.path.join(_APP_ROOT, "scripts", "_backfill_text", "week11.txt")).read(),
 }
 
 # Approximate real send dates (Tuesday mornings), just for history ordering.
@@ -59,6 +64,7 @@ REAL_SEND_DATES = {
     6: datetime(2026, 10, 20, 10, 0),
     7: datetime(2026, 10, 27, 10, 0),
     8: datetime(2026, 11, 3, 10, 0),
+    11: datetime(2026, 11, 24, 12, 0),
 }
 
 
